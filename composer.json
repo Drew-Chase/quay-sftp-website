@@ -5,7 +5,8 @@
     },
     "autoload": {
         "psr-4": {
-            "routes\\": "api/routes/"
+            "routes\\": "api/routes/",
+            "data\\": "api/data/"
         }
     }
 }
